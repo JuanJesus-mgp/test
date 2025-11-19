@@ -18,3 +18,7 @@ printf("Hola mateo");
 int restar(int a, int b) {
     return a - b;
 }
+
+int division(int c, int d) {
+    return c / d;
+}
