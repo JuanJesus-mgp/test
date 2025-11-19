@@ -11,3 +11,7 @@ printf("Hola mateo");
 
     return 0;
 }
+
+int restar(int a, int b) {
+    return a - b;
+}
